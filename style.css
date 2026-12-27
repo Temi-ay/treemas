@@ -2,9 +2,21 @@
     box-sizing:border-box;
 }
 
-h1 {
+body {
+    background: #bd0b23;
     color: white;
+    text-align: center;
+    font-family: sans-serif;
+}
+
+h1 {
+    color: #f2b715;
     font-size: 30px;
+}
+
+button {
+    background: #29884a;
+    color: white;
 }
 
 #tree {
@@ -41,4 +53,37 @@ h1 {
  
 #tree.placing .gift {
     pointer-events: none;
+}
+
+dialog {
+    background: #d7e8a8;
+    color: #226804;
+    border: 6px solid #29884a;
+    border-radius: 16px;
+}
+
+dialog .outline {
+    color: #bd0b23;
+    border-color: #bd0b23;
+}
+
+#picker {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+#picker input {
+    position: absolute;
+    opacity: 0;
+}
+
+#picker img {
+    width: 56px;
+    height: 56px;
+    padding: 4px;
+    object-fit: contain;
+    border: 3px solid transparent;
+    border-radius: 12px;
+    cursor: pointer;
 }
